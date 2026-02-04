@@ -16,38 +16,19 @@ const About = () => {
           </div>
 
           <div className="grid lg:grid-cols-2 gap-12 items-center">
-            {/* Left Image Grid */}
-            <div className="grid grid-cols-2 gap-4">
-              <div className="space-y-4">
-                <div className="rounded-xl overflow-hidden shadow-lg">
-                  <img 
-                    src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?w=400&h=300&fit=crop"
-                    alt="Food Processing Facility"
-                    className="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="rounded-xl overflow-hidden shadow-lg">
-                  <img 
-                    src="https://images.unsplash.com/photo-1758519289582-398f2d7a4a88?w=400&h=350&fit=crop"
-                    alt="Business Consultation"
-                    className="w-full h-56 object-cover hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
+            {/* Left Image */}
+            <div className="relative">
+              <div className="rounded-2xl overflow-hidden shadow-2xl">
+                <img 
+                  src="https://images.unsplash.com/photo-1617448570768-09ae7a069496?w=800&h=600&fit=crop"
+                  alt="Food Processing Consulting"
+                  className="w-full h-96 object-cover"
+                />
               </div>
-              <div className="space-y-4 pt-8">
-                <div className="rounded-xl overflow-hidden shadow-lg">
-                  <img 
-                    src="https://images.unsplash.com/photo-1617448570646-652843c87581?w=400&h=350&fit=crop"
-                    alt="Food Safety Compliance"
-                    className="w-full h-56 object-cover hover:scale-105 transition-transform duration-300"
-                  />
-                </div>
-                <div className="rounded-xl overflow-hidden shadow-lg">
-                  <img 
-                    src="https://images.unsplash.com/photo-1758691461935-202e2ef6b69f?w=400&h=300&fit=crop"
-                    alt="Strategic Planning"
-                    className="w-full h-48 object-cover hover:scale-105 transition-transform duration-300"
-                  />
+              <div className="absolute -bottom-6 -right-6 bg-white rounded-xl shadow-lg p-6 hidden lg:block">
+                <div className="text-center">
+                  <div className="text-3xl font-bold text-emerald-600">17+</div>
+                  <div className="text-sm text-gray-600 mt-1">Years of<br/>Experience</div>
                 </div>
               </div>
             </div>
