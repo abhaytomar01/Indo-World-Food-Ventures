@@ -1,29 +1,13 @@
 import React from "react";
 import "@/App.css";
-import Navbar from "./components/Navbar";
-import Hero from "./components/Hero";
-import About from "./components/About";
-import Services from "./components/Services";
-import WhyChooseUs from "./components/WhyChooseUs";
-import Testimonials from "./components/Testimonials";
-import Contact from "./components/Contact";
-import Footer from "./components/Footer";
-import WhatsAppButton from "./components/WhatsAppButton";
-import { Toaster } from "./components/ui/sonner";
 
 function App() {
   return (
     <div className="App">
-      <Navbar />
-      <Hero />
-      <About />
-      <Services />
-      <WhyChooseUs />
-      <Testimonials />
-      <Contact />
-      <Footer />
-      <WhatsAppButton />
-      <Toaster />
+      <div className="min-h-screen bg-white p-8">
+        <h1 className="text-4xl font-bold text-gray-900">Test Page</h1>
+        <p className="text-lg text-gray-600 mt-4">If you see this, React is working!</p>
+      </div>
     </div>
   );
 }
