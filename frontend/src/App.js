@@ -2,7 +2,7 @@ import React from "react";
 import "@/App.css";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
-import About from "./components/About";
+// import About from "./components/About";
 import Services from "./components/Services";
 import WhyChooseUs from "./components/WhyChooseUs";
 import Testimonials from "./components/Testimonials";
@@ -15,7 +15,7 @@ function App() {
     <div className="App">
       <Navbar />
       <Hero />
-      <About />
+      {/* <About /> */}
       <Services />
       <WhyChooseUs />
       <Testimonials />
