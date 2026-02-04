@@ -4,11 +4,10 @@ import { Button } from './ui/button';
 import { Input } from './ui/input';
 import { Textarea } from './ui/textarea';
 import { companyInfo, submitContactForm } from '../data/mock';
-import { useToast } from '../hooks/use-toast';
 
 const Contact = () => {
-  const { toast } = useToast();
   const [isSubmitting, setIsSubmitting] = useState(false);
+  const [showSuccess, setShowSuccess] = useState(false);
   const [formData, setFormData] = useState({
     name: '',
     company: '',
@@ -31,13 +30,8 @@ const Contact = () => {
 
     try {
       const result = await submitContactForm(formData);
+      setShowSuccess(true);
       
-      toast({
-        title: "Success!",
-        description: result.message,
-        duration: 5000,
-      });
-
       // Reset form
       setFormData({
         name: '',
@@ -46,13 +40,11 @@ const Contact = () => {
         phone: '',
         message: ''
       });
+
+      // Hide success message after 5 seconds
+      setTimeout(() => setShowSuccess(false), 5000);
     } catch (error) {
-      toast({
-        title: "Error",
-        description: "Something went wrong. Please try again.",
-        variant: "destructive",
-        duration: 5000,
-      });
+      alert("Something went wrong. Please try again.");
     } finally {
       setIsSubmitting(false);
     }
@@ -155,6 +147,12 @@ const Contact = () => {
             {/* Contact Form */}
             <div className="bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
               <h3 className="text-2xl font-bold text-gray-900 mb-6">Send Us a Message</h3>
+              
+              {showSuccess && (
+                <div className="mb-6 p-4 bg-emerald-50 border border-emerald-200 rounded-lg">
+                  <p className="text-emerald-700 font-medium">Thank you for your inquiry. We will contact you soon!</p>
+                </div>
+              )}
               
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
